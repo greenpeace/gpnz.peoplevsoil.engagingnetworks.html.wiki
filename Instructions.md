@@ -1,5 +1,5 @@
 # gpnz.peoplevsoil.engagingnetworks.html
-Header / Footer template
+[Header](https://github.com/greenpeace/gpnz.peoplevsoil.engagingnetworks.html/blob/master/header.html) / [Footer](https://github.com/greenpeace/gpnz.peoplevsoil.engagingnetworks.html/blob/master/footer.html) template
 
 ## EN page builder instructions
 
